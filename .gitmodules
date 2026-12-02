@@ -1,0 +1,4 @@
+[submodule "CONDUCTOR"]
+	path = CONDUCTOR
+	url = https://github.com/ejsing4code/CONDUCTOR.git
+	branch = powersystems-integration
