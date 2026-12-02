@@ -19,4 +19,4 @@ The [pinned CONDUCTOR fork](https://github.com/ejsing4code/CONDUCTOR/tree/e6260e
 
 ## Report companion
 
-The [saved CONDUCTOR session](https://ejsing4code.github.io/PowerSystems-public/conductor_session_20261201_1457.html) contains the charts and conversation used as a report reference. Download the HTML and open it in a browser to explore the charts.
+The [saved CONDUCTOR session](https://ejsing4code.github.io/PowerSystems-public/conductor_session_20261201_1457.html) contains the charts and conversation used as a report reference.
