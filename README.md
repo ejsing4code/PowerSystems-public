@@ -1,3 +1,4 @@
+This repository accompanies a student project for DTU’s course 46700 Introduction to Electric Power Systems.
 # PowerSystems
 
 This project converts a PowerFactory operating point to pandapower JSON and uses a modified version of CONDUCTOR to run nominal load flow and contingency studies.
